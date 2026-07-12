@@ -1,0 +1,12 @@
+{
+  "schema_version": "mert_spatial_label_v0",
+  "sample_id": "song002_000000_000005",
+  "scene_preset": "chorus_wide",
+  "global": {
+    "width": 0.85,
+    "distance_m": 1.2,
+    "room_size": 0.45,
+    "reverb_send": 0.35
+  }
+}
+

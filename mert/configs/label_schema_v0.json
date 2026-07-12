@@ -1,0 +1,45 @@
+{
+  "schema_version": "mert_spatial_label_v0",
+  "feature_dim": 1024,
+  "continuous_parameters": [
+    {
+      "name": "width",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "unit": "normalized"
+    },
+    {
+      "name": "distance_m",
+      "minimum": 0.5,
+      "maximum": 5.0,
+      "unit": "m"
+    },
+    {
+      "name": "room_size",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "unit": "normalized"
+    },
+    {
+      "name": "reverb_send",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "unit": "normalized"
+    }
+  ],
+  "presets": [
+    "intro_narrow",
+    "verse_narrow",
+    "prechorus_build",
+    "chorus_wide",
+    "bridge_far",
+    "ambient_deep",
+    "drop_immersive",
+    "vocal_focus"
+  ],
+  "model": {
+    "hidden_dims": [256, 128],
+    "dropout": 0.1
+  }
+}
+

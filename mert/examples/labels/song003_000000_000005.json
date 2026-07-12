@@ -1,0 +1,12 @@
+{
+  "schema_version": "mert_spatial_label_v0",
+  "sample_id": "song003_000000_000005",
+  "scene_preset": "ambient_deep",
+  "global": {
+    "width": 0.9,
+    "distance_m": 2.5,
+    "room_size": 0.75,
+    "reverb_send": 0.7
+  }
+}
+

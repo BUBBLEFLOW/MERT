@@ -1,0 +1,4 @@
+{"sample_id":"song001_000000_000005","song_id":"song001","audio_path":"audio/song001.wav","start_sec":0.0,"end_sec":5.0,"target_path":"labels/song001_000000_000005.json","split":"train"}
+{"sample_id":"song002_000000_000005","song_id":"song002","audio_path":"audio/song002.wav","start_sec":0.0,"end_sec":5.0,"target_path":"labels/song002_000000_000005.json","split":"validation"}
+{"sample_id":"song003_000000_000005","song_id":"song003","audio_path":"audio/song003.wav","start_sec":0.0,"end_sec":5.0,"target_path":"labels/song003_000000_000005.json","split":"test"}
+
